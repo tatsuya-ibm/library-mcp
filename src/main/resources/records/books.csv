@@ -1,0 +1,51 @@
+book_id,book_name,book_author_name,book_category,book_related_technology,book_expertise_level,book_release_year
+B00001,Practical SQL Recipes for the Field,Tanaka Taro,Database,SQL,2,2023
+B00002,Easy-to-Understand Java Introduction,Sato Hanako,Programming,Java,1,2024
+B00003,Data Analysis with Python in Practice,Suzuki Ichiro,Data Science,Python,3,2022
+B00004,Network Basics to Construction,Takahashi Sakura,Network,TCP/IP,2,2021
+B00005,Cloud Infrastructure Practical Guide,Ito Kenta,Cloud,AWS,3,2023
+B00006,How to Proceed with Agile Development,Watanabe Misaki,Development Methodology,Agile,2,2024
+B00007,Docker/Kubernetes Introduction,Yoshida Naoki,Container Technology,Docker,3,2023
+B00008,Fundamentals of Information Security,Kobayashi Ai,Security,Cryptography,2,2022
+B00009,Version Control with Git,Nakamura Tetsuya,Development Tool,Git,1,2024
+B00010,Vulnerability Measures for Web Applications,Kato Yuki,Security,HTTP,4,2021
+B00011,Introduction to Linux Command Line,Yamada Ken,Operating System,Linux,1,2023
+B00012,Basics of JavaScript Frameworks,Morishita Shingo,Programming,JavaScript,2,2024
+B00013,Mathematics for Machine Learning Engineers,Hayashi Shizuka,Data Science,Mathematics,4,2022
+B00014,Practical Azure Infrastructure Construction,Matsumoto Hiroshi,Cloud,Azure,3,2023
+B00015,Principles and Practices of DevOps,Inoue Daisuke,Development Methodology,DevOps,3,2024
+B00016,Design and Utilization of NoSQL Databases,Kimura Fumika,Database,NoSQL,3,2022
+B00017,Introduction to Smartphone App Development (Android),Saito Makoto,Programming,Android,2,2023
+B00018,Introduction to Smartphone App Development (iOS),Ishii Rina,Programming,iOS,2,2023
+B00019,Basics of Project Management,Nishimura Koji,Project Management,PMBOK,2,2024
+B00020,Statistical Analysis with R,Murakami Tomoko,Data Science,R,3,2021
+B00021,AWS Certified Solutions Architect Associate Exam Prep,Fujita Takeshi,Certification,AWS,3,2023
+B00022,Thorough Strategy Network Specialist Textbook,Ogawa Megumi,Certification,Network,4,2022
+B00023,Java Concurrent Programming,Taniguchi Masahiko,Programming,Java,4,2024
+B00024,Image Recognition with Deep Learning,Noguchi Miho,Data Science,Python,5,2023
+B00025,Introduction to Google Cloud Platform,Otsuka Osamu,Cloud,GCP,2,2024
+B00026,CI/CD Pipeline Construction with Jenkins,Harada Kaoru,Development Tool,Jenkins,3,2022
+B00027,Textbook for Web Security Professionals,Miyazaki Shingo,Security,OWASP,4,2023
+B00028,Practical Ansible Construction Techniques for the Field,Shimada Yumi,Configuration Management,Ansible,3,2024
+B00029,Thorough Explanation of React Hooks,Ueda Kenta,Programming,JavaScript,3,2023
+B00030,Introduction to Statistics,Mori Yusuke,Data Science,Statistics,2,2022
+B00031,Database Performance Tuning,Yoshizawa Mai,Database,SQL,4,2021
+B00032,Web Development with Spring Boot,Takeuchi Ryo,Programming,Java,3,2023
+B00033,Fundamentals and Applications of Natural Language Processing,Kaneko Satoshi,Data Science,Python,4,2024
+B00034,Kubernetes Operation Practical Guide,Hasegawa Kozue,Container Technology,Kubernetes,4,2022
+B00035,Principles and Patterns of System Design,Sasaki Yutaka,System Design,UML,3,2023
+B00036,Front-end Development with Vue.js,Matsuura Ami,Programming,JavaScript,2,2024
+B00037,Time Series Data Analysis,Furukawa Toru,Data Science,Python,3,2021
+B00038,Infrastructure Automation with Terraform,Sawada Kazuya,Configuration Management,Terraform,3,2023
+B00039,Best Practices for API Design,Nemoto Yuko,System Design,API,3,2024
+B00040,Basics and Applications of Blockchain,Tsukamoto Susumu,Other,Blockchain,3,2022
+B00041,Thorough Introduction to SQL Server,Nomura Daisuke,Database,SQL Server,2,2023
+B00042,Web Development with TypeScript,Koike Chihiro,Programming,TypeScript,3,2024
+B00043,Data Visualization Techniques,Hamada Kohei,Data Science,Tableau,3,2022
+B00044,Site Reliability Engineering (SRE),Nishida Aya,Operation,SRE,4,2023
+B00045,Introduction to Embedded System Development,Nakajima Hiroshi,Programming,C++,2,2024
+B00046,Principles of UX Design,Miura Natsuki,Other,UX,2,2023
+B00047,PostgreSQL Practical Guide,Ono Kenji,Database,PostgreSQL,3,2022
+B00048,Mobile App Development with React Native,Hayashida Mika,Programming,JavaScript,3,2024
+B00049,Fundamentals of Business Intelligence,Takeda Shinji,Data Science,BI,2,2023
+B00050,How to Proceed with AI Projects,Yoshida Saori,Other,AI,3,2024

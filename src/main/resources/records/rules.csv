@@ -1,0 +1,6 @@
+rules_id,rules_description
+R00001,Users can borrow up to three books at the same time.
+R00002,Users who have one book on loan that has not been returned after the scheduled return date will not be able to borrow the book.
+R00003,If one user checks out a book other users cannot borrow it.
+R00004,The user addition process can only be executed by users whose user_role is admin.
+R00005,Ensure the latest lending status is available before lending books.
